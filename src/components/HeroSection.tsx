@@ -17,7 +17,7 @@ export default function HeroSection() {
           className="absolute inset-0 opacity-[0.03]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(20,184,166,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(20,184,166,0.3) 1px, transparent 1px)",
+              "linear-gradient(rgba(224,145,181,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(224,145,181,0.3) 1px, transparent 1px)",
             backgroundSize: "60px 60px",
           }}
         />
@@ -150,7 +150,7 @@ export default function HeroSection() {
               <a
                 href="/Idah_Mokwena_Maloleke_CV.pdf"
                 download
-                className="inline-flex items-center gap-2 px-7 py-3.5 bg-teal text-navy-deep font-bold rounded-full hover:bg-teal-light transition-all duration-300 hover:shadow-xl hover:shadow-teal/25 hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 px-7 py-3.5 bg-teal text-white font-bold rounded-full hover:bg-teal-light transition-all duration-300 hover:shadow-xl hover:shadow-teal/25 hover:-translate-y-0.5"
               >
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -159,7 +159,7 @@ export default function HeroSection() {
               </a>
               <a
                 href="mailto:mamorakane.mokwena@gmail.com"
-                className="inline-flex items-center gap-2 px-7 py-3.5 border-2 border-teal text-teal font-bold rounded-full hover:bg-teal hover:text-navy-deep transition-all duration-300 hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 px-7 py-3.5 border-2 border-teal text-teal font-bold rounded-full hover:bg-teal hover:text-white transition-all duration-300 hover:-translate-y-0.5"
               >
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />

@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy-deep: #0A1A2F;
-  --color-navy-mid: #0F2438;
-  --color-navy-light: #1A3350;
-  --color-teal: #14B8A6;
-  --color-teal-light: #2DD4BF;
-  --color-teal-glow: rgba(20, 184, 166, 0.15);
-  --color-gray-100: #F1F5F9;
-  --color-gray-400: #94A3B8;
-  --color-gray-700: #334155;
-  --color-white: #F8FAFC;
+  --color-navy-deep: #3D0F2E;
+  --color-navy-mid: #4A1030;
+  --color-navy-light: #5C1943;
+  --color-teal: #E091B5;
+  --color-teal-light: #F4C2D7;
+  --color-teal-glow: rgba(224, 145, 181, 0.2);
+  --color-gray-100: #FAF0F4;
+  --color-gray-400: #755D6B;
+  --color-gray-700: #1A1A1A;
+  --color-white: #FFFFFF;
   --font-heading: "Playfair Display", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
 }
@@ -69,10 +69,10 @@ body {
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(20, 184, 166, 0.3);
+    box-shadow: 0 0 20px rgba(224, 145, 181, 0.3);
   }
   50% {
-    box-shadow: 0 0 40px rgba(20, 184, 166, 0.6);
+    box-shadow: 0 0 40px rgba(224, 145, 181, 0.6);
   }
 }
 

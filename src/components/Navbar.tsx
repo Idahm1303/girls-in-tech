@@ -59,7 +59,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-full bg-teal flex items-center justify-center text-navy-deep font-bold text-sm transition-transform group-hover:scale-110">
+            <div className="w-10 h-10 rounded-full bg-teal flex items-center justify-center text-white font-bold text-sm transition-transform group-hover:scale-110">
               IM
             </div>
             <span className="text-white font-semibold text-lg hidden sm:block">
@@ -100,7 +100,7 @@ export default function Navbar() {
             <a
               href="/Idah_Mokwena_Maloleke_CV.pdf"
               download
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal text-navy-deep font-semibold text-sm rounded-full hover:bg-teal-light transition-all duration-200 hover:shadow-lg hover:shadow-teal/25"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal text-white font-semibold text-sm rounded-full hover:bg-teal-light transition-all duration-200 hover:shadow-lg hover:shadow-teal/25"
             >
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -151,7 +151,7 @@ export default function Navbar() {
           <a
             href="/Idah_Mokwena_Maloleke_CV.pdf"
             download
-            className="mt-4 w-full text-center py-3 bg-teal text-navy-deep font-semibold rounded-full hover:bg-teal-light transition-all"
+            className="mt-4 w-full text-center py-3 bg-teal text-white font-semibold rounded-full hover:bg-teal-light transition-all"
           >
             Download CV
           </a>
