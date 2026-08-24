@@ -60,7 +60,7 @@ const stats = [
       </svg>
     ),
     value: "AI Dev & PM",
-    label: "System Lead & Media Team",
+    label: "System Lead & Brand Ambassador",
   },
 ];
 

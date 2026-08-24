@@ -83,7 +83,7 @@ const leadership = [
 
 const experiences = [
   {
-    role: "Girls in Tech Ambassador / Faculty of ICT Media Team",
+    role: "Girls in Tech Ambassador / Faculty of ICT Brand Ambassador",
     company: "Tshwane University of Technology",
     dates: "March 2025 – To Date",
     description: "Managing faculty media communications, event promotion, and outreach initiatives across TUT ICT campuses.",

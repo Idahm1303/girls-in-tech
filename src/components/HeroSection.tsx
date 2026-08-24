@@ -79,7 +79,7 @@ export default function HeroSection() {
                 <span className="text-teal">Mokwena-Maloleke</span>
               </h1>
               <p className="text-lg sm:text-xl text-teal-light font-medium mb-3 max-w-2xl">
-                Computer Science Diploma Student &bull; Girls in Tech Chairperson &amp; ICT Faculty Media Team &bull; Project Manager &amp; AI Developer
+                Computer Science Diploma Student &bull; Girls in Tech Chairperson &amp; Faculty of ICT Brand Ambassador &bull; Project Manager &amp; AI Developer
               </p>
               <p className="text-gray-400 text-base sm:text-lg mb-6">
                 Project Management &nbsp;|&nbsp; AI Development &nbsp;|&nbsp; Community Leadership
