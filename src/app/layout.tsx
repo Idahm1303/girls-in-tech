@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Idah Mokwena-Maloleke — Full Stack Engineer · AI Developer · Project Manager",
     description:
-      "Full-Stack Development | AI Solutions | Community Leadership. Available immediately.",
+      "Full-Stack Development | AI Solutions | Brand Ambassador. Available immediately.",
     type: "website",
   },
 };

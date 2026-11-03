@@ -95,7 +95,7 @@ const projects = [
   },
   {
     title: "Girls in Tech Community Platform",
-    category: "Web Platform & Community",
+    category: "Web Platform & Ambassador",
     company: "TUT Faculty of ICT (2025–Present)",
     description:
       "Academic community platform for women in tech featuring WIL (Work-Integrated Learning) listings, mentorship matching, event hub, and scholarship discovery.",

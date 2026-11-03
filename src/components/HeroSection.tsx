@@ -82,7 +82,7 @@ export default function HeroSection() {
                 Full Stack Engineer &bull; AI Developer &bull; Project Manager &bull; Girls in Tech Chairperson
               </p>
               <p className="text-gray-400 text-base sm:text-lg mb-6">
-                Full-Stack Development &nbsp;|&nbsp; AI Solutions &nbsp;|&nbsp; Community Leadership
+                Full-Stack Development &nbsp;|&nbsp; AI Solutions &nbsp;|&nbsp; Brand Ambassador
               </p>
             </div>
 
