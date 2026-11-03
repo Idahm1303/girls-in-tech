@@ -141,6 +141,18 @@ const projects = [
     ],
     liveUrl: "https://agriopportunity.vercel.app/",
   },
+  {
+    title: "Second Chance Access Hub",
+    category: "Education Access Platform",
+    company: "Personal Project · In Progress",
+    description:
+      "A web platform focused on helping people explore second-chance education and access opportunities.",
+    details: [
+      "Currently in development",
+      "Visit the live application to explore the project",
+    ],
+    liveUrl: "https://second-chance-access-hub.vercel.app/",
+  },
 ];
 
 export default function ProjectsSection() {
