@@ -86,7 +86,7 @@ export default function EducationSection() {
                 <div className="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-gray-300" />
                 <h4 className="font-bold text-navy-deep">ND: Information Technology</h4>
                 <p className="text-teal text-sm font-medium">Tshwane University of Technology (Student No. 204900014)</p>
-                <p className="text-gray-400 text-sm mt-0.5">2004 (Completed core modules)</p>
+                <p className="text-gray-400 text-sm mt-0.5">2004 (Core modules not completed)</p>
               </div>
 
               {/* Matric */}

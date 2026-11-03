@@ -8,9 +8,10 @@ interface ProjectCardProps {
   company: string;
   description: string;
   details: string[];
+  liveUrl?: string;
 }
 
-export function ProjectCard({ title, category, company, description, details }: ProjectCardProps) {
+export function ProjectCard({ title, category, company, description, details, liveUrl }: ProjectCardProps) {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
@@ -59,6 +60,19 @@ export function ProjectCard({ title, category, company, description, details }: 
             <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
           </svg>
         </button>
+        {liveUrl && (
+          <a
+            href={liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 justify-center mt-4 px-5 py-2.5 bg-teal text-white text-sm font-semibold rounded-full hover:bg-teal-light transition-colors"
+          >
+            View live app
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 0L18 3m0 0v6m0-6h-6" />
+            </svg>
+          </a>
+        )}
       </div>
     </div>
   );
@@ -105,6 +119,28 @@ const projects = [
       "Coordinated with sponsors, faculty members, and student volunteers",
     ],
   },
+  {
+    title: "My Portfolio",
+    category: "Portfolio Website",
+    company: "Personal Project",
+    description:
+      "My live portfolio website, showcasing my background, experience, skills, and work.",
+    details: [
+      "Personal website highlighting my professional profile and project work",
+    ],
+    liveUrl: "https://idah-mokwena.vercel.app/",
+  },
+  {
+    title: "AgriOpportunity",
+    category: "Web Application",
+    company: "Personal Project",
+    description:
+      "A live application focused on agricultural opportunities.",
+    details: [
+      "Explore the live AgriOpportunity application",
+    ],
+    liveUrl: "https://agriopportunity.vercel.app/",
+  },
 ];
 
 export default function ProjectsSection() {
@@ -134,7 +170,7 @@ export default function ProjectsSection() {
             Real-World Impact
           </p>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-deep">
-            Key Projects
+            Projects
           </h2>
           <div className="mt-4 w-20 h-1 bg-teal rounded-full mx-auto" />
         </div>

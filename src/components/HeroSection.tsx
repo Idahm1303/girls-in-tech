@@ -58,7 +58,7 @@ export default function HeroSection() {
                   alt="Idah Mokwena-Maloleke"
                   width={288}
                   height={288}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[center_20%]"
                   priority
                 />
               </div>
@@ -79,10 +79,10 @@ export default function HeroSection() {
                 <span className="text-teal">Mokwena-Maloleke</span>
               </h1>
               <p className="text-lg sm:text-xl text-teal-light font-medium mb-3 max-w-2xl">
-                Computer Science Diploma Student &bull; Girls in Tech Chairperson &amp; Faculty of ICT Brand Ambassador &bull; Project Manager &amp; AI Developer
+                Full Stack Engineer &bull; AI Developer &bull; Project Manager &bull; Girls in Tech Chairperson
               </p>
               <p className="text-gray-400 text-base sm:text-lg mb-6">
-                Project Management &nbsp;|&nbsp; AI Development &nbsp;|&nbsp; Community Leadership
+                Full-Stack Development &nbsp;|&nbsp; AI Solutions &nbsp;|&nbsp; Community Leadership
               </p>
             </div>
 

@@ -83,6 +83,18 @@ const leadership = [
 
 const experiences = [
   {
+    role: "Full Stack Engineer",
+    company: "4IR Research Lab",
+    dates: "August 2026 – To Date",
+    description: "Working in a Work-Integrated Learning role, developing and maintaining full stack web applications and digital solutions that support research and innovation initiatives.",
+    details: [
+      "Designing and building full stack applications using modern web technologies",
+      "Collaborating with research and technical teams to deliver user-focused digital solutions",
+      "Contributing to the development lifecycle from planning and implementation to testing and deployment",
+    ],
+    isCurrent: true,
+  },
+  {
     role: "Girls in Tech Ambassador / Faculty of ICT Brand Ambassador",
     company: "Tshwane University of Technology",
     dates: "March 2025 – To Date",

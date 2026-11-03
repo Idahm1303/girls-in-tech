@@ -17,12 +17,13 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Idah Mokwena-Maloleke — CS Diploma Student · Girls in Tech Chairperson · AI Developer",
+  title: "Idah Mokwena-Maloleke — Full Stack Engineer · AI Developer · Project Manager",
   description:
-    "Personal portfolio website for Idah Mokwena-Maloleke — Computer Science Diploma Student, Girls in Tech Chairperson, Project Manager & AI Developer based in Pretoria North.",
+    "Personal portfolio website for Idah Mokwena-Maloleke — Full Stack Engineer, AI Developer, Project Manager, and Girls in Tech Chairperson based in Pretoria North.",
   keywords: [
     "Idah Mokwena-Maloleke",
     "Idah Mokwena",
+    "Full Stack Engineer",
     "Computer Science",
     "Girls in Tech Chairperson",
     "Project Manager",
@@ -35,9 +36,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Idah Mokwena-Maloleke" }],
   openGraph: {
-    title: "Idah Mokwena-Maloleke — CS Diploma Student · Girls in Tech Chairperson · AI Developer",
+    title: "Idah Mokwena-Maloleke — Full Stack Engineer · AI Developer · Project Manager",
     description:
-      "Project Management | AI Development | Community Leadership. Available immediately.",
+      "Full-Stack Development | AI Solutions | Community Leadership. Available immediately.",
     type: "website",
   },
 };

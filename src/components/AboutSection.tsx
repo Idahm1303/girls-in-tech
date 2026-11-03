@@ -38,13 +38,13 @@ export default function AboutSection() {
           {/* Main content */}
           <div className="lg:col-span-3 space-y-6 reveal">
             <p className="text-gray-700 text-lg leading-relaxed font-medium">
-              &ldquo;A driven individual with a positive outlook.&rdquo; Works efficiently with diverse groups of people, a fast learner who adapts well to change and pressure, friendly with an upbeat attitude, ambitious and hardworking, committed to excellence, an excellent communicator and good listener.
+              I am a Full Stack Engineer with a strong interest in building practical, people-centered digital solutions. I combine technical development skills with project leadership, communication, and a passion for creating technology that solves real-world problems.
             </p>
             <p className="text-gray-700 text-lg leading-relaxed">
-              I am a final-year Computer Science Diploma student at Tshwane University of Technology (Faculty of ICT), actively serving as Chairperson for Girls in Tech across three campuses. My focus centers on AI software development, project management, and community leadership within the technology space.
+              I am currently completing my final year in Computer Science at Tshwane University of Technology while working as a Full Stack Engineer in a Work-Integrated Learning role at 4IR Research Lab. I also serve as Chairperson for Girls in Tech and Faculty of ICT Brand Ambassador, where I support women in STEM and promote digital opportunity across campus communities.
             </p>
             <p className="text-gray-700 text-lg leading-relaxed">
-              Currently, I manage end-to-end delivery of an innovative AI-powered Digital Career Guidance System combining OCR-based result extraction, APS calculation, and a university recommendation engine. Combining deep technical fundamentals with extensive professional leadership, I strive to empower women in STEM while building impactful digital solutions.
+              My work spans full-stack web development, AI-enabled systems, project delivery, and community impact. I am passionate about building innovative solutions, mentoring others, and contributing to the growth of technology and leadership in South Africa.
             </p>
           </div>
 
@@ -52,10 +52,11 @@ export default function AboutSection() {
           <div className="lg:col-span-2 space-y-4 reveal">
             {[
               { label: "Name", value: "Idah Mokwena-Maloleke" },
-              { label: "Role", value: "Girls in Tech Chairperson & AI Dev" },
+              { label: "Role", value: "Full Stack Engineer & AI Dev" },
               { label: "Location", value: "Kirkney, Pretoria North" },
               { label: "Email", value: "mamorakane.mokwena@gmail.com", href: "mailto:mamorakane.mokwena@gmail.com" },
               { label: "Phone", value: "074 467 9448", href: "tel:0744679448" },
+              { label: "Portfolio", value: "idah-mokwena.vercel.app", href: "https://idah-mokwena.vercel.app/" },
               { label: "LinkedIn", value: "linkedin.com/in/idah-mokwena", href: "https://linkedin.com/in/idah-mokwena" },
               { label: "GitHub", value: "github.com/Idahm1303", href: "https://github.com/Idahm1303" },
               { label: "Status", value: "Available Immediately" },
