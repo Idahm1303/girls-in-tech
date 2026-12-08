@@ -105,6 +105,7 @@ const projects = [
       "Mentorship matching and event management module for faculty workshops and AI Week",
       "Scholarship hub highlighting financial aid and professional development opportunities",
     ],
+    liveUrl: "https://girls-in-tech-alpha.vercel.app",
   },
   {
     title: '"Assist a Girl to Apply" Outreach Campaign',
