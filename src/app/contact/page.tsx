@@ -7,19 +7,19 @@ export const metadata: Metadata = {
 
 const socialLinks = [
   {
-    name: "Instagram",
-    href: "https://www.instagram.com/FacultyofICT_TUT",
-    platform: "instagram",
-  },
-  {
     name: "Facebook",
-    href: "https://www.facebook.com/p/Faculty-of-ICT-Tshwane-University-of-Technology-61556755880834/",
+    href: "https://www.facebook.com/people/Girlsintechfoicttut/61597367064148/?mibextid=wwXIfr&rdid=A6HqcGfMa9E4bBNP&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ASokZJ4EU%2F%3Fmibextid%3DwwXIfr",
     platform: "facebook",
   },
   {
-    name: "X",
-    href: "https://x.com/FacultyofICT_TUT",
-    platform: "x",
+    name: "TikTok",
+    href: "https://www.tiktok.com/@girlsintech.foict?_r=1&_t=ZS-9BxRf5ST6Ki",
+    platform: "tiktok",
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/girlsintech_foict_tut?jplx=OGk2b2k1cmR5aGln&utm_source=qr",
+    platform: "instagram",
   },
 ] as const;
 
@@ -52,6 +52,14 @@ function SocialIcon({ platform }: { platform: SocialPlatform }) {
     );
   }
 
+  if (platform === "tiktok") {
+    return (
+      <svg aria-hidden="true" className="social-icon social-icon-tiktok" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M19.6 8.1a7.2 7.2 0 0 1-4.2-1.4v7.5a5.8 5.8 0 1 1-5.8-5.8c.4 0 .8 0 1.2.1v3.2a2.6 2.6 0 1 0 1.4 2.3V2.5h3.2c.2 2 1.8 3.7 4.2 3.9v1.7Z" />
+      </svg>
+    );
+  }
+
   if (platform === "whatsapp") {
     return (
       <svg aria-hidden="true" className="social-icon social-icon-whatsapp" fill="none" viewBox="0 0 24 24">
@@ -75,7 +83,7 @@ export default function ContactPage() {
         <p className="eyebrow">Girls in Tech · TUT Faculty of ICT</p>
         <h1 id="contact-title">Contact us</h1>
         <p className="contact-intro">
-          Get in touch with our lead organiser or follow the Faculty of ICT on
+          Get in touch with our lead organiser or follow Girls in Tech on
           social media.
         </p>
 
@@ -86,7 +94,7 @@ export default function ContactPage() {
             <div>
               <dt>Email</dt>
               <dd>
-                <a href="mailto:Manetjetv@tut.ac.za">Manetjetv@tut.ac.za</a>
+                <a href="mailto:GirlsInTech@tut.ac.za">GirlsInTech@tut.ac.za</a>
               </dd>
             </div>
             <div>
@@ -97,7 +105,7 @@ export default function ContactPage() {
             </div>
           </dl>
 
-          <h3>Follow the Faculty of ICT</h3>
+          <h3>Follow Girls in Tech</h3>
           <ul className="contact-social-links">
             {socialLinks.map((link) => (
               <li key={link.name}>

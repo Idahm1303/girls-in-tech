@@ -231,6 +231,7 @@ summary {
 .hero-tut-logo {
   width: 166px;
   height: auto;
+  filter: brightness(0) invert(1);
 }
 
 .hero-logo {
